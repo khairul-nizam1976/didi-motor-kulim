@@ -126,7 +126,7 @@ section{padding:30px 0;scroll-margin-top:90px}.section-head{display:flex;align-i
       <div class="formgrid">
         <div class="field"><label>Nama</label><input id="customerName" placeholder="Nama anda"></div>
         <div class="field"><label>Nombor telefon</label><input id="customerPhone" type="tel" placeholder="Contoh: 01X-XXXXXXX"></div>
-        <div class="field"><label>Model diminati</label><select id="customerModel"><option>Proton Saga</option><option>Proton Persona</option><option>Proton S70</option><option>Proton X50</option><option>Proton X70</option><option>Proton X90</option><option>Proton e.MAS 7</option><option>Belum pasti</option></select></div>
+        <div class="field"><label>Model diminati</label><select id="customerModel"><option>Proton Saga</option><option>Proton Persona</option><option>Proton S70</option><option>Proton X50</option><option>Proton X70</option><option>Proton X90</option><option>Belum pasti</option></select></div>
         <div class="field"><label>Jenis pertanyaan</label><select id="customerNeed"><option>Harga dan quotation</option><option>Kalkulator pinjaman</option><option>Promosi</option><option>Tempahan dan delivery</option><option>Test drive</option></select></div>
         <div class="field wide"><label>Nota tambahan (pilihan)</label><input id="customerNote" placeholder="Contoh: Berminat dengan warna putih, deposit RM5,000"></div>
       </div>
@@ -148,8 +148,7 @@ const models=[
 {name:"Proton S70",desc:"Sedan moden dengan ruang dan keselesaan.",price:56800,image:"https://global-img.bitauto.my/usercenter/yhzx/20260922/260/w1260_m0_q100_yichecar_007843526036833.jpg",official:"https://www.proton.com/models/s70-prime-lite"},
 {name:"Proton X50",desc:"SUV kompak untuk gaya hidup aktif.",price:85800,image:"https://pandulaju.com.my/wp-content/uploads/2025/07/all-new-proton-x50-2026-10.jpg",official:"https://www.proton.com/models/x50"},
 {name:"Proton X70",desc:"SUV keluarga dengan ruang dan keselesaan.",price:106800,image:"https://cms-assets.proton.com/proton-cms-blob/media/nsfpdgtu/2026-proton-x70_3.jpg",official:"https://www.proton.com/models/x70"},
-{name:"Proton X90",desc:"SUV 7-tempat duduk untuk keluarga.",price:106800,image:"https://paultan.org/image/2026/03/Proton-X90-2026_EXT_19_BM.jpg",official:"https://www.proton.com/models/x90"},
-{name:"Proton e.MAS 7",desc:"SUV elektrik Proton; semak varian dan pakej semasa.",price:96800,image:"https://technave.com/data/files/article/202412161128189246.jpg",official:"https://emas.proton.com/"}
+{name:"Proton X90",desc:"SUV 7-tempat duduk untuk keluarga.",price:106800,image:"https://paultan.org/image/2026/03/Proton-X90-2026_EXT_19_BM.jpg",official:"https://www.proton.com/models/x90"}
 ];
 let selected=models[0];
 function carPhoto(model, extraClass="") { return `<img class="${extraClass}" src="${model.image}" alt="${model.name}" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.style.display='none';this.parentElement.classList.add('image-unavailable');">`; }
